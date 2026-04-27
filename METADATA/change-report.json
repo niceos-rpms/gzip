@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "gzip",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.14-1",
+        "old": "1.14-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "gzip",
+        "old": "gzip"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.14",
+        "old": "1.14"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "gzip-1.14.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "904cabe022613be95b02d3236b5b1beebe2335cf1e19df75a003df51417e172f",
+      "exists_in_core": true,
+      "new_sha256": "904cabe022613be95b02d3236b5b1beebe2335cf1e19df75a003df51417e172f",
+      "old_lock_sha256": "904cabe022613be95b02d3236b5b1beebe2335cf1e19df75a003df51417e172f"
+    },
+    "spec_file": "gzip.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "gzip",
+  "run_id": "20260427T175349Z"
+}

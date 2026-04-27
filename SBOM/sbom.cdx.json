@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/gzip/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later AND GFDL-1.3-only"
+          }
+        }
+      ],
+      "name": "gzip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gzip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.14-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "904cabe022613be95b02d3236b5b1beebe2335cf1e19df75a003df51417e172f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "45b5d82901e1edbf11f3340dbed8ac2bb48afa4a595aa8107bed5100caf61376"
+        }
+      ],
+      "purl": "pkg:rpm/gzip@1.14-1",
+      "type": "library",
+      "version": "1.14-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "01a7b881bd220bfdf615f97b8718f80bdfd3f6add385b993dcf6efd14e8c0ac6"
+        }
+      ],
+      "name": "gzip-1.14.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/gzip/gzip-1.14.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gzip-1.14.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/gzip/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later AND GFDL-1.3-only"
+          }
+        }
+      ],
+      "name": "gzip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gzip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.14-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "904cabe022613be95b02d3236b5b1beebe2335cf1e19df75a003df51417e172f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "45b5d82901e1edbf11f3340dbed8ac2bb48afa4a595aa8107bed5100caf61376"
+        }
+      ],
+      "purl": "pkg:rpm/gzip@1.14-1",
+      "type": "library",
+      "version": "1.14-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

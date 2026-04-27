@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gzip:gzip:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "less"
+    ],
+    "Provides": [
+      "gunzip",
+      "gzip",
+      "zcat",
+      "bundled(gnulib)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gzip@1.14-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "45b5d82901e1edbf11f3340dbed8ac2bb48afa4a595aa8107bed5100caf61376",
+  "metadata_format": 2,
+  "package_dir": "gzip",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gzip.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gzip-1.14.tar.xz",
+        "gost12": "e219349b208cd59191a39ad5c98ef80e58874cb6496a7464b71bb61bdc439762",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gzip-1.14.tar.xz",
+        "remote_url": "https://ftp.gnu.org/gnu/gzip/gzip-1.14.tar.xz",
+        "sha256": "01a7b881bd220bfdf615f97b8718f80bdfd3f6add385b993dcf6efd14e8c0ac6",
+        "size": 885748,
+        "token": "https://ftp.gnu.org/gnu/gzip/gzip-1.14.tar.xz",
+        "wanted": "gzip-1.14.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.14-1",
+    "gost12": "13b826b98abee1c37530ddfb0451b6bc0b965f4d3bb1e6f670271c25b9adee3d",
+    "license": "GPL-3.0-or-later AND GFDL-1.3-only",
+    "name_tag": "gzip",
+    "preprocessed_sha256": "11a1a0ef479aa85dd7054154b9faa7aaf4c9efa84d250709faebd49e32344566",
+    "release": "1",
+    "sha256": "904cabe022613be95b02d3236b5b1beebe2335cf1e19df75a003df51417e172f",
+    "summary": "File compression and decompression",
+    "url": "https://www.gnu.org/software/gzip/",
+    "version": "1.14"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}

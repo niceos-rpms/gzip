@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gzip-1.14.tar.xz",
+      "gost12": "e219349b208cd59191a39ad5c98ef80e58874cb6496a7464b71bb61bdc439762",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gzip-1.14.tar.xz",
+      "remote_url": "https://ftp.gnu.org/gnu/gzip/gzip-1.14.tar.xz",
+      "sha256": "01a7b881bd220bfdf615f97b8718f80bdfd3f6add385b993dcf6efd14e8c0ac6",
+      "size": 885748,
+      "token": "https://ftp.gnu.org/gnu/gzip/gzip-1.14.tar.xz",
+      "wanted": "gzip-1.14.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gzip",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.14-1",
+    "name": "gzip",
+    "release": "1",
+    "version": "1.14"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gzip.spec",
+    "gost12": "13b826b98abee1c37530ddfb0451b6bc0b965f4d3bb1e6f670271c25b9adee3d",
+    "preprocessed_sha256": "11a1a0ef479aa85dd7054154b9faa7aaf4c9efa84d250709faebd49e32344566",
+    "sha256": "904cabe022613be95b02d3236b5b1beebe2335cf1e19df75a003df51417e172f"
+  }
+}
